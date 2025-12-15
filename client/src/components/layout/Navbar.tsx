@@ -11,7 +11,7 @@ export function Navbar() {
         <Link href="/">
           <a className="flex items-center gap-2 group">
             <div className="w-8 h-8 rounded-lg overflow-hidden shadow-lg group-hover:scale-105 transition-transform">
-              <img src={Screenshot_2025_12_15_at_11_04_43_PM} alt="Zeena Logo" className="w-full h-full object-cover ml-[5px] mr-[5px] mt-[5px] mb-[5px] pl-[5px] pr-[5px] pt-[5px] pb-[5px]" />
+              <img src={Screenshot_2025_12_15_at_11_04_43_PM} alt="Zeena Logo" className="w-full h-full object-cover ml-[5px] mr-[5px] mt-[5px] mb-[5px] pl-[0px] pr-[0px] pt-[0px] pb-[0px]" />
             </div>
             <span className="font-bold text-xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">
               Zeena
