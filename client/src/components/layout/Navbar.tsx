@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import logo from "@assets/generated_images/minimalist_z_logo_for_zeena_app.png";
+import logo from "@assets/image_1765839694079.png";
 
 export function Navbar() {
   return (
