@@ -10,6 +10,9 @@ export function Navbar() {
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <Link href="/">
           <a className="flex items-center gap-2 group">
+            <div className="w-8 h-8 rounded-lg overflow-hidden shadow-lg group-hover:scale-105 transition-transform">
+              <img src={Screenshot_2025_12_15_at_11_04_43_PM} alt="Zeena logo" className="w-full h-full object-cover" />
+            </div>
             <span className="font-bold text-xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">
               Zeena
             </span>
