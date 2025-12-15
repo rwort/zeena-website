@@ -25,7 +25,7 @@ export function Hero() {
             
             <h1 className="text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight mb-6">
               Scan. Pay. <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-purple-500 to-secondary animate-gradient-x">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary animate-gradient-x">
                 Just Go.
               </span>
             </h1>
@@ -67,8 +67,8 @@ export function Hero() {
               <p className="text-sm text-muted-foreground">Secure & queue-free</p>
             </div>
             <div>
-              <div className="w-10 h-10 rounded-full bg-purple-500/10 flex items-center justify-center mb-3">
-                <Zap className="w-5 h-5 text-purple-600" />
+              <div className="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center mb-3">
+                <Zap className="w-5 h-5 text-secondary-foreground" />
               </div>
               <h3 className="font-semibold mb-1">AI Assistant</h3>
               <p className="text-sm text-muted-foreground">Personalized picks</p>

@@ -11,7 +11,7 @@ export function Navbar() {
             <div className="w-8 h-8 rounded-lg overflow-hidden shadow-lg group-hover:scale-105 transition-transform">
               <img src={logo} alt="Zeena Logo" className="w-full h-full object-cover" />
             </div>
-            <span className="font-bold text-xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-primary to-purple-800">
+            <span className="font-bold text-xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">
               Zeena
             </span>
           </a>
