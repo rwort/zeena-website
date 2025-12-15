@@ -10,7 +10,6 @@ export function Hero() {
       {/* Abstract Background Elements */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2" />
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-secondary/10 rounded-full blur-[100px] translate-y-1/2 -translate-x-1/2" />
-
       <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
         <div className="space-y-8 relative z-10">
           <motion.div 
@@ -30,9 +29,7 @@ export function Hero() {
               </span>
             </h1>
             
-            <p className="text-lg text-muted-foreground md:w-3/4 leading-relaxed">
-              Zeena is your AI-powered personal shopping assistant. Skip the lines and checkout instantly with your phone.
-            </p>
+            <p className="text-lg text-muted-foreground md:w-3/4 leading-relaxed">Zeena is your AI-powered self-checkout and personal shopping assistant. Skip the lines and checkout instantly with your phone.</p>
           </motion.div>
 
           <motion.div 
