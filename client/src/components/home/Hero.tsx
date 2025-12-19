@@ -27,7 +27,7 @@ export function Hero() {
           >
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/20 text-secondary-foreground text-sm font-medium mb-6">
               <Zap className="w-4 h-4 fill-current" />
-              <span>Queue-free shopping is here</span>
+              <span>Coming Soon</span>
             </div>
             
             <h1 className="text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight mb-6">
@@ -46,12 +46,6 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="flex flex-col sm:flex-row gap-4"
           >
-            <Button asChild size="lg" className="h-14 px-8 rounded-full text-lg shadow-xl shadow-primary/25 bg-primary hover:bg-primary/90">
-              <Link href="/scan">
-                Try Demo <ArrowRight className="ml-2 w-5 h-5" />
-              </Link>
-            </Button>
-            
             <Dialog>
               <DialogTrigger asChild>
                 <Button variant="outline" size="lg" className="h-14 px-8 rounded-full text-lg border-2 gap-2 group">

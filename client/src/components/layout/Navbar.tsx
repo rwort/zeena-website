@@ -22,11 +22,6 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-4">
-          <Link href="/scan">
-            <Button className="bg-primary hover:bg-primary/90 text-white shadow-lg shadow-primary/20 rounded-full px-6">
-              Start Shopping
-            </Button>
-          </Link>
         </div>
       </div>
     </nav>
