@@ -2,7 +2,15 @@ import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 import heroImage from "@assets/generated_images/pov_scanning_item_in_store.png";
-import { ArrowRight, ScanLine, Smartphone, Zap } from "lucide-react";
+import demoVideo from "@assets/Zeena_Video_Demo_1766154542972.mp4";
+import { ArrowRight, ScanLine, Smartphone, Zap, Play } from "lucide-react";
+import {
+  Dialog,
+  DialogContent,
+  DialogTrigger,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 
 export function Hero() {
   return (
@@ -43,9 +51,30 @@ export function Hero() {
                 Try Demo <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
             </Link>
-            <Button variant="outline" size="lg" className="h-14 px-8 rounded-full text-lg border-2">
-              Watch Video
-            </Button>
+            
+            <Dialog>
+              <DialogTrigger asChild>
+                <Button variant="outline" size="lg" className="h-14 px-8 rounded-full text-lg border-2 gap-2 group">
+                  <Play className="w-5 h-5 fill-current group-hover:scale-110 transition-transform" />
+                  Watch Video
+                </Button>
+              </DialogTrigger>
+              <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-none">
+                <DialogHeader className="sr-only">
+                  <DialogTitle>Zeena Demo Video</DialogTitle>
+                </DialogHeader>
+                <div className="relative aspect-video w-full">
+                  <video 
+                    src={demoVideo} 
+                    controls 
+                    className="w-full h-full object-contain"
+                    playsInline
+                  >
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </DialogContent>
+            </Dialog>
           </motion.div>
 
           <div className="grid grid-cols-3 gap-8 pt-8 border-t border-border/50">
