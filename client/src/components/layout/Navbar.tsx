@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { Button } from "@/components/ui/button";
+import { Zap } from "lucide-react";
 import logo from "@assets/Screenshot 2025-12-15 at 11.04.43 PM.png";
 
 export function Navbar() {
@@ -15,10 +15,11 @@ export function Navbar() {
             </span>
         </Link>
 
-        <div className="hidden md:flex items-center gap-6">
-          <Link href="/"><a className="text-sm font-medium hover:text-primary transition-colors">Home</a></Link>
-          <Link href="#"><a className="text-sm font-medium hover:text-primary transition-colors">How it works</a></Link>
-          <Link href="#"><a className="text-sm font-medium hover:text-primary transition-colors">For Retailers</a></Link>
+        <div className="flex-1 flex items-center justify-center">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/20 text-secondary-foreground text-sm font-medium">
+            <Zap className="w-4 h-4 fill-current" />
+            <span>Coming Soon</span>
+          </div>
         </div>
 
         <div className="flex items-center gap-4">

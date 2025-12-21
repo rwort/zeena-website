@@ -25,11 +25,6 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/20 text-secondary-foreground text-sm font-medium mb-6">
-              <Zap className="w-4 h-4 fill-current" />
-              <span>Coming Soon</span>
-            </div>
-            
             <h1 className="text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight mb-6">
               Scan. Pay. <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary animate-gradient-x">
