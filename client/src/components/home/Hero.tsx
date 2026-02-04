@@ -113,7 +113,7 @@ export function Hero() {
                 </div>
                 <div className="flex-1">
                   <h4 className="font-semibold text-sm">Cotton Tee</h4>
-                  <p className="text-xs text-muted-foreground">$24.00</p>
+                  <p className="text-xs text-muted-foreground">SAR 24.00</p>
                 </div>
                 <Button size="sm" className="rounded-full h-8 w-8 p-0 bg-primary">
                   <ArrowRight className="w-4 h-4" />
